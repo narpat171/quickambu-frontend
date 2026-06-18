@@ -3,7 +3,7 @@ import "./index.css";
 
 import App from "./App.jsx";
 import BookDetails from "./components/BookDetails.jsx";
-import UserDashboard from "./components/Booking.jsx";
+import UserDashboard from "./components/UserDashboard.jsx";
 import "leaflet/dist/leaflet.css";
 import Role from "./components/Role.jsx";
 import AmbuRegister from "./components/AmbuRegister.jsx";
@@ -17,7 +17,6 @@ import About from "./components/About.jsx";
 import UserLogin from "./components/UserLogin.jsx";
 import DriverLogin from "./components/DriverLogin.jsx";
 import AmbulanceDashboard from "./components/AmbulanceDashboard.jsx";
-import { User } from "lucide-react";
 
 // 👇 1. यहाँ AdminDashboard को इम्पोर्ट किया गया है 
 import AdminDashboard from "./components/AdminDashboard.jsx"; 
@@ -33,7 +32,7 @@ const router = createBrowserRouter([
     element: <UserDashboard />,
   },
   {
-    path: "/Bookdetails",
+    path: "/BookDetails",
     element: <BookDetails />,
   },
   {
