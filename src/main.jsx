@@ -2,7 +2,6 @@ import { createRoot } from "react-dom/client";
 import "./index.css";
 
 import App from "./App.jsx";
-import BookDetails from "./components/BookDetails.jsx";
 import UserDashboard from "./components/UserDashboard.jsx";
 import "leaflet/dist/leaflet.css";
 import Role from "./components/Role.jsx";
@@ -30,10 +29,6 @@ const router = createBrowserRouter([
   {
     path: "/UserDashboard",
     element: <UserDashboard />,
-  },
-  {
-    path: "/BookDetails",
-    element: <BookDetails />,
   },
   {
     path: "/About",
