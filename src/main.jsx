@@ -2,7 +2,7 @@ import { createRoot } from "react-dom/client";
 import "./index.css";
 
 import App from "./App.jsx";
-import BookDetails from "./components/bookdetails.jsx";
+import BookDetails from "./components/BookDetails.jsx";
 import UserDashboard from "./components/Booking.jsx";
 import "leaflet/dist/leaflet.css";
 import Role from "./components/Role.jsx";
